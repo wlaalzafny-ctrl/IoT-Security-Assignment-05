@@ -1,0 +1,20 @@
+# IoT Security Lab Assignment 05
+
+## Project Information
+- Student:  (Walaa Abdulrahman)
+- Enrollment: 22202041073
+- Course: Special Topics in Information Security
+- Assignment: IoT and Cyber-Physical Systems Security
+
+## Project Description
+This project simulates IoT security mechanisms including data encryption and device lifecycle management using Python and AES-128 encryption.
+
+## How to Run
+1. Open in Google Colab
+2. Run all cells
+3. View outputs for encryption and lifecycle simulation
+
+## Files Included
+- IoT_Security_Walaa_22202041073.ipynb
+- Screenshots of outputs
+- PDF report with handwritten answers
